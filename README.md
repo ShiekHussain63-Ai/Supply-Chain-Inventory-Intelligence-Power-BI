@@ -4,15 +4,15 @@ A six-page Power BI report exploring inventory health, demand forecasting, suppl
 
 ## Report previews
 
-![Executive Overview dashboard](Dashboard-Executive-Overview.png)
+![Executive Overview dashboard](Screenshots/Screenshot%202026-12-30%20161605.png)
 <details>
 <summary>View the remaining five report pages</summary>
 
-![Report screenshot 2](Screenshot%202026-12-30%20161635.png)
-![Report screenshot 3](Screenshot%202026-12-30%20161804.png)
-![Report screenshot 4](Screenshot%202026-12-30%20162322.png)
-![Report screenshot 5](Screenshot%202026-12-30%20162347.png)
-![Report screenshot 6](Screenshot%202026-12-30%20162515.png)
+![Report screenshot 2](Screenshots/Screenshot%202026-12-30%20161635.png)
+![Report screenshot 3](Screenshots/Screenshot%202026-12-30%20161804.png)
+![Report screenshot 4](Screenshots/Screenshot%202026-12-30%20162322.png)
+![Report screenshot 5](Screenshots/Screenshot%202026-12-30%20162347.png)
+![Report screenshot 6](Screenshots/Screenshot%202026-12-30%20162515.png)
 
 </details>
 
@@ -38,10 +38,10 @@ A six-page Power BI report exploring inventory health, demand forecasting, suppl
 
 ## Project files
 
-- [Power BI report](Supply_Chain_Inventory_Intelligence.pbix)
-- [Synthetic dataset](supply_chain_dataset1.csv)
-- [Analysis methodology](Analysis-Methodology.md)
-- [Demo video](Supply_Chain_Demo_Compressed.mp4)
+- [Power BI report](Power%20Bi/Supply_Chain_Inventory_Intelligence.pbix)
+- [Synthetic dataset](Dataset/supply_chain_dataset1.csv)
+- [Analysis methodology](Documentation/Analysis-Methodology.md)
+- [Demo video](Demo/Supply_Chain_Demo_Compressed.mp4)
 
 ## Getting started
 
@@ -54,4 +54,3 @@ Power Query prepares the data. A star schema connects the fact table to product,
 ## Data note
 
 The dataset is synthetic. Recommendations illustrate analytical methods and should be validated against real operational constraints.
-
