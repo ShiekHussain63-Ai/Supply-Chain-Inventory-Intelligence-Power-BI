@@ -31,6 +31,24 @@ A six-page Power BI report exploring inventory health, demand forecasting, suppl
 11. Which regions generate the highest sales?
 12. How would different reorder quantities affect stock levels?
 
+
+## Business Answers and Solutions
+
+Results below use the full synthetic 2024 dataset unless a latest-date snapshot is specified. See the [analysis methodology](Documentation/Analysis-Methodology.md) for calculations and recommendations.
+
+1. **Revenue** — Sales total $33.43M. Track monthly revenue to identify changes in performance.
+2. **Top products** — SKU_38 leads with $1.06M in sales, followed by SKU_40 at $0.92M. Use ABC classification to prioritize monitoring.
+3. **Gross margin** — Gross profit is $11.09M and margin is 33.17%. Monitor margin alongside sales growth.
+4. **Replenishment** — On December 30, 11 distinct SKUs across 14 SKU–warehouse records were below their reorder points. Review the largest shortfalls first.
+5. **Warehouse stock** — WH_2 holds 24,504 units in the latest snapshot, the most of the five warehouses. Review allocation before transferring stock.
+6. **Inventory turnover** — The full-period estimate is 15.52x, using cost of goods sold divided by average daily inventory value. Compare turnover with stockout risk.
+7. **Forecast accuracy** — Weighted absolute forecast error is 11.87%, corresponding to 88.13% accuracy under the 1 − WAPE convention.
+8. **Monthly forecast errors** — September has the highest weighted error at 22.80%, followed by October at 22.38%. Investigate the largest deviations.
+9. **Supplier lead time** — SUP_5 has the shortest average lead time at 6.96 days. Assess capacity and reliability before changing sourcing.
+10. **Supplier variability** — SUP_7 has the highest population standard deviation of lead time at 4.47 days. Review its variability when setting buffers.
+11. **Regional sales** — North leads with $8.41M, followed by East at $8.40M. Regional sales are close, so investigate demand and stock before reallocating.
+12. **Reorder scenarios** — For example, SKU_41 at WH_1 has 363 units against a reorder point of 370. Adding 10 units gives 373, or 3 above the point. The What-If parameter simulates the change.
+
 ## Report pages
 
 | Page | Purpose |
