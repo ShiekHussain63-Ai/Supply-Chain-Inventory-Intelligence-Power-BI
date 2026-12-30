@@ -16,7 +16,7 @@ A six-page Power BI report exploring inventory health, demand forecasting, suppl
 
 </details>
 
-## 12 Business Questions
+##  Business Questions
 
 1. How much revenue is the business generating?
 2. Which products contribute most to revenue?
