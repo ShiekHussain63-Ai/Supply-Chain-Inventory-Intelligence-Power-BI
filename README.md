@@ -1,17 +1,27 @@
 # Supply Chain & Inventory Intelligence
 
-A six-page Power BI report for exploring stock health, demand forecasting, supplier performance and replenishment decisions using a synthetic supply chain dataset.
+A six-page Power BI report exploring inventory health, demand forecasting, supplier performance and replenishment using a synthetic supply chain dataset.
 
-## Report preview
+## Report previews
 
-Explore the [six report screenshots](Screenshots/) or watch the [recorded walkthrough](Demo/Supply_chain_Inventory_Recording.mp4).
+![Executive Overview dashboard](Dashboard-Executive-Overview.png)
+<details>
+<summary>View the remaining five report pages</summary>
+
+![Report screenshot 2](Screenshot%202026-12-30%20161635.png)
+![Report screenshot 3](Screenshot%202026-12-30%20161804.png)
+![Report screenshot 4](Screenshot%202026-12-30%20162322.png)
+![Report screenshot 5](Screenshot%202026-12-30%20162347.png)
+![Report screenshot 6](Screenshot%202026-12-30%20162515.png)
+
+</details>
 
 ## Business questions
 
 - Which SKUs are below their reorder points?
-- Where is stock concentrated across warehouses?
-- How closely does forecast demand match units sold?
-- Which suppliers have shorter lead times?
+- Where is inventory concentrated across warehouses?
+- How closely does forecast demand match actual units sold?
+- Which suppliers have shorter and more predictable lead times?
 - Which SKUs contribute most to sales?
 - How does a proposed reorder quantity change stock?
 
@@ -26,25 +36,22 @@ Explore the [six report screenshots](Screenshots/) or watch the [recorded walkth
 | Warehouse & Regional Analysis | Stock by warehouse and sales by region |
 | Advanced Decision Intelligence | SKU ranking, ABC classification and reorder scenarios |
 
-## Files
+## Project files
 
-- [Power Bi](Power%20Bi/) — editable PBIX report.
-- [Dataset](Dataset/) — synthetic CSV source.
-- [Screenshots](Screenshots/) — report page previews.
-- [Demo](Demo/) — recorded report walkthrough.
-- [Documentation](Documentation/) — methodology, metric definitions and recommendations.
+- [Power BI report](Supply_Chain_Inventory_Intelligence.pbix)
+- [Synthetic dataset](supply_chain_dataset1.csv)
+- [Analysis methodology](Analysis-Methodology.md)
+- [Demo video](Supply_Chain_Demo_Compressed.mp4)
 
-## Open the report
+## Getting started
 
-1. Download the PBIX and CSV.
-2. Open the PBIX in Power BI Desktop.
-3. If refresh asks for a source path, use **Transform data** and update the CSV source to its downloaded location.
-4. Use the date, warehouse and SKU slicers to explore the pages.
+Open the PBIX in Power BI Desktop. To refresh the report, use Transform data to update the CSV source path to the downloaded dataset. Explore the date, warehouse and SKU slicers.
 
 ## Methods
 
-Power Query prepares the source data. A star schema connects the fact table to product, warehouse, supplier, region and date dimensions. DAX measures support KPI calculations, forecast evaluation and interactive replenishment scenarios.
+Power Query prepares the data. A star schema connects the fact table to product, warehouse, supplier, region and date dimensions. DAX measures support sales and inventory KPIs, forecast error, ABC classification and what-if replenishment scenarios.
 
 ## Data note
 
-The dataset is synthetic and the results illustrate analytical methods. Recommendations should be validated against real operational constraints before use.
+The dataset is synthetic. Recommendations illustrate analytical methods and should be validated against real operational constraints.
+
