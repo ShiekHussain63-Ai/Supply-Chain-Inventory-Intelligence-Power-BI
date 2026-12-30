@@ -16,14 +16,20 @@ A six-page Power BI report exploring inventory health, demand forecasting, suppl
 
 </details>
 
-## Business questions
+## 12 Business Questions
 
-- Which SKUs are below their reorder points?
-- Where is inventory concentrated across warehouses?
-- How closely does forecast demand match actual units sold?
-- Which suppliers have shorter and more predictable lead times?
-- Which SKUs contribute most to sales?
-- How does a proposed reorder quantity change stock?
+1. How much revenue is the business generating?
+2. Which products contribute most to revenue?
+3. What is the business's gross profit margin?
+4. Which products need replenishment?
+5. Which warehouses hold the most inventory?
+6. How efficiently is inventory turning over?
+7. How accurate are demand forecasts?
+8. Which months have the highest forecast errors?
+9. Which suppliers have the shortest lead times?
+10. Which suppliers have the most inconsistent lead times?
+11. Which regions generate the highest sales?
+12. How would different reorder quantities affect stock levels?
 
 ## Report pages
 
